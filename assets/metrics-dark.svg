@@ -9,10 +9,10 @@
   <rect x="0.5" y="0.5" width="289" height="175" rx="12" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
   <text x="22.5" y="29" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Activity</text>
   <text x="22.5" y="58" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Commits (1Y)</text>
-  <text x="267.5" y="58" text-anchor="end" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">172</text>
+  <text x="267.5" y="58" text-anchor="end" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">185</text>
   <line x1="22.5" y1="69" x2="267.5" y2="69" stroke="#21262d" stroke-width="1"/>
   <text x="22.5" y="90" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Pull Requests</text>
-  <text x="267.5" y="90" text-anchor="end" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">10</text>
+  <text x="267.5" y="90" text-anchor="end" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">11</text>
   <line x1="22.5" y1="101" x2="267.5" y2="101" stroke="#21262d" stroke-width="1"/>
   <text x="22.5" y="122" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Public Repos</text>
   <text x="267.5" y="122" text-anchor="end" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">8</text>
@@ -24,8 +24,8 @@
   <rect x="305.5" y="0.5" width="289" height="175" rx="12" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
   <text x="327.5" y="29" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Streak</text>
   <text x="327.5" y="60" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Current Streak</text>
-  <text x="327.5" y="74" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">—</text>
-  <text x="572.5" y="66" text-anchor="end" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">0d</text>
+  <text x="327.5" y="74" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Dec 6</text>
+  <text x="572.5" y="66" text-anchor="end" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">1d</text>
   <line x1="327.5" y1="84" x2="572.5" y2="84" stroke="#21262d" stroke-width="1"/>
   <text x="327.5" y="102" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Longest Streak</text>
   <text x="327.5" y="116" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Oct 4 – Oct 10</text>
@@ -33,36 +33,36 @@
   <line x1="327.5" y1="126" x2="572.5" y2="126" stroke="#21262d" stroke-width="1"/>
   <text x="327.5" y="144" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Public (1Y)</text>
   <text x="327.5" y="158" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">last 12 months</text>
-  <text x="572.5" y="150" text-anchor="end" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">189</text>
+  <text x="572.5" y="150" text-anchor="end" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">203</text>
 
   <!-- Card 3: Languages -->
   <rect x="610.5" y="0.5" width="289" height="175" rx="12" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
   <text x="632.5" y="29" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500">Languages</text>
   <g clip-path="url(#lang-bar-dark)">
     <rect x="632.5" y="48" width="245" height="7" fill="#161b22"/>
-    <rect x="632.50" y="48" width="191.16" height="7" fill="#3572A5"/>
-    <rect x="823.66" y="48" width="21.75" height="7" fill="#dea584"/>
-    <rect x="845.41" y="48" width="18.90" height="7" fill="#f1e05a"/>
-    <rect x="864.31" y="48" width="6.24" height="7" fill="#e34c26"/>
-    <rect x="870.55" y="48" width="2.06" height="7" fill="#663399"/>
-    <rect x="872.61" y="48" width="4.89" height="7" fill="#264b99"/>
+    <rect x="632.50" y="48" width="186.99" height="7" fill="#3572A5"/>
+    <rect x="819.49" y="48" width="25.31" height="7" fill="#dea584"/>
+    <rect x="844.80" y="48" width="18.23" height="7" fill="#f1e05a"/>
+    <rect x="863.03" y="48" width="6.12" height="7" fill="#e34c26"/>
+    <rect x="869.15" y="48" width="1.99" height="7" fill="#663399"/>
+    <rect x="871.14" y="48" width="6.36" height="7" fill="#012456"/>
   </g>
   <circle cx="636" cy="78" r="3.5" fill="#3572A5"/>
   <text x="646" y="82" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Python</text>
-  <text x="748" y="82" text-anchor="end" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">78.0%</text>
+  <text x="748" y="82" text-anchor="end" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">76.3%</text>
   <circle cx="760" cy="78" r="3.5" fill="#dea584"/>
   <text x="770" y="82" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Rust</text>
-  <text x="872" y="82" text-anchor="end" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">8.9%</text>
+  <text x="872" y="82" text-anchor="end" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">10.3%</text>
   <circle cx="636" cy="108" r="3.5" fill="#f1e05a"/>
   <text x="646" y="112" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">JavaScript</text>
-  <text x="748" y="112" text-anchor="end" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">7.7%</text>
+  <text x="748" y="112" text-anchor="end" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">7.4%</text>
   <circle cx="760" cy="108" r="3.5" fill="#e34c26"/>
   <text x="770" y="112" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">HTML</text>
   <text x="872" y="112" text-anchor="end" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">2.5%</text>
   <circle cx="636" cy="138" r="3.5" fill="#663399"/>
   <text x="646" y="142" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">CSS</text>
   <text x="748" y="142" text-anchor="end" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">0.8%</text>
-  <circle cx="760" cy="138" r="3.5" fill="#264b99"/>
-  <text x="770" y="142" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Inno Setup</text>
+  <circle cx="760" cy="138" r="3.5" fill="#012456"/>
+  <text x="770" y="142" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">PowerShell</text>
   <text x="872" y="142" text-anchor="end" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">0.7%</text>
 </svg>
