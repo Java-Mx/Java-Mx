@@ -142,9 +142,9 @@
 <p align="center">
   <a href="https://github.com/Java-Mx">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/heatmap-dark.svg?v=1f9de82e" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/heatmap-light.svg?v=1f9de82e" />
-      <img src="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/heatmap-dark.svg?v=1f9de82e" alt="Ashwin Chhawaniya (Java-Mx) full-year GitHub contribution heatmap" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/heatmap-dark.svg?v=c34db338" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/heatmap-light.svg?v=c34db338" />
+      <img src="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/heatmap-dark.svg?v=c34db338" alt="Ashwin Chhawaniya (Java-Mx) full-year GitHub contribution heatmap" width="100%" />
     </picture>
   </a>
 </p>
@@ -152,9 +152,9 @@
 <p align="center">
   <a href="https://github.com/Java-Mx">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/trend-dark.svg?v=1f9de82e" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/trend-light.svg?v=1f9de82e" />
-      <img src="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/trend-dark.svg?v=1f9de82e" alt="Ashwin Chhawaniya (Java-Mx) 30-day contribution trend" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/trend-dark.svg?v=c34db338" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/trend-light.svg?v=c34db338" />
+      <img src="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/trend-dark.svg?v=c34db338" alt="Ashwin Chhawaniya (Java-Mx) 30-day contribution trend" width="100%" />
     </picture>
   </a>
 </p>
@@ -170,9 +170,9 @@
 <p align="center">
   <a href="https://github.com/Java-Mx">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/metrics-dark.svg?v=1f9de82e" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/metrics-light.svg?v=1f9de82e" />
-      <img alt="Ashwin Chhawaniya (Java-Mx) GitHub Activity, Streak, and Languages" src="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/metrics-dark.svg?v=1f9de82e" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/metrics-dark.svg?v=c34db338" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/metrics-light.svg?v=c34db338" />
+      <img alt="Ashwin Chhawaniya (Java-Mx) GitHub Activity, Streak, and Languages" src="https://raw.githubusercontent.com/Java-Mx/Java-Mx/main/assets/metrics-dark.svg?v=c34db338" width="100%" />
     </picture>
   </a>
 </p>
